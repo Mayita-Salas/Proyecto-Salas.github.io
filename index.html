@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Normas de Prevención en Redes Sociales</title>
+<link rel="stylesheet" href="estilos.css">
+<link rel="icon" type="Colegio.png" href="favicon.png">
+
+</head>
+
+<body>
+
+<div id="pantalla-nombre">
+    <h1>Ingresa tu nombre</h1>
+    <input type="text" id="nombre" placeholder="Tu nombre">
+    <button onclick="ingresar()">Entrar</button>
+</div>
+
+
+<div id="pantalla-bienvenida">
+    <p id="mensajeBienvenida"></p>
+</div>
+
+
+<div id="contenido" style="display:none;"></div>
+
+
+<img src="Banner.gif" alt="Banner" class="banner">
+
+
+<nav>
+    <a href="#" onclick="mostrar('inicio')">Inicio</a>
+    <a href="#" onclick="mostrar('objetivo')">Objetivos</a>
+    <a href="#" onclick="mostrar('normas')">Normas</a>
+    <a href="#" onclick="mostrar('riesgos')">Riesgos</a>
+    <a href="#" onclick="mostrar('interactivo')">Zona Interactiva</a>
+</nav>
+
+
+<section id="inicio" class="activo">
+<div class="contenedor">
+
+<h2 class="titulo-movimiento">
+Normas de prevención en el uso de redes sociales<br>
+en los estudiantes de Básica Superior
+</h2>
+
+<div class="bloque-lateral">
+    <div class="bloque-texto">
+        <p>
+        El presente sitio web ha sido diseñado como un recurso informativo y educativo
+        dirigido a los estudiantes de Básica Superior de la Unidad Educativa Fiscal
+        Dolores Sucre, con el propósito de fomentar el uso responsable, seguro y consciente
+        de las redes sociales.
+        </p>
+
+        <p>
+        Actualmente, las redes sociales forman parte de la vida diaria de niños y adolescentes.
+        Sin embargo, su uso inadecuado puede generar riesgos como el ciberacoso, la pérdida
+        de privacidad y la exposición a contenidos inapropiados.
+        </p>
+
+        <p>
+        Este proyecto orienta a los estudiantes mediante información clara, normas preventivas
+        y recursos interactivos que fortalecen una cultura digital basada en el respeto,
+        la responsabilidad y la seguridad.
+        </p>
+    </div>
+
+    <div class="bloque-imagen">
+        <img src="periodico.png" alt="Imagen informativa">
+    </div></div>
+
+
+
+<div class="importancia">
+
+    <h2 class="movimiento">Importancia del uso responsable de las redes sociales</h2>
+    <p class="intro">
+        Usar las redes sociales de forma responsable permite aprovechar sus beneficios
+        sin poner en riesgo la seguridad, la privacidad ni el bienestar personal.
+    </p>
+
+    
+    <center><div class="img-libre"><img src="Alumnos.gif" alt="Imagen informativa" width="500" height="350"></div><center>
+
+    <div class="cards">
+
+        <div class="card-interactiva" onclick="activar(this)">
+            <h3>Comunicación positiva <center><br>Haga Click</center></h3>
+            <p class="oculto">
+                Un uso responsable fomenta el respeto, evita conflictos y mejora la
+                convivencia digital entre los usuarios.
+            </p>
+        </div>
+
+        <div class="card-interactiva" onclick="activar(this)">
+            <h3>Cuidado de la privacidad <center><br>Haga Click</center></h3>
+            <p class="oculto">
+                Proteger los datos personales evita riesgos como el robo de información
+                y el contacto con personas desconocidas.
+            </p>
+        </div>
+
+        <div class="card-interactiva" onclick="activar(this)">
+            <h3>Bienestar emocional <center><br>Haga Click</center> </h3>
+            <p class="oculto">
+                El uso adecuado de las redes ayuda a prevenir el ciberacoso y fortalece
+                la autoestima de los estudiantes.
+            </p>
+        </div>
+
+    </div></div></div>
+ </div>
+</div>
+<div class="bloque-info">
+
+    <div class="texto">
+        <h3>¿Qué busca este proyecto?</h3>
+        <p>
+            Este proyecto promueve una cultura digital segura mediante el uso
+            responsable y consciente de las redes sociales.
+        </p>
+    </div>
+
+    <div class="imagen">
+  
+        <div class="img-libre"><img src="Seguridad.png" alt="Imagen informativa" width="500" height="450"></div>
+    </div>
+
+</div>
+
+
+<div class="bloque-info invertido">
+
+    <div class="texto">
+        <h3>Problema actual</h3>
+        <ul class="lista">
+            <li>Ciberacoso</li>
+            <li>Exposición a desconocidos</li>
+            <li>Pérdida de privacidad</li>
+            <li>Uso excesivo del celular</li>
+        </ul>
+    </div>
+
+    <div class="imagen">
+        <div class="img-libre"><img src="Seguros.png" alt="Imagen informativa" width="500" height="450"></div>
+    </div>
+
+</div>
+
+
+<div class="cuadro-simple">
+    <h3>Finalidad del proyecto</h3>
+    <p>
+        Prevenir riesgos digitales, orientar a los estudiantes y fortalecer
+        una cultura digital segura basada en el respeto y la responsabilidad.
+    </p>
+</div>
+
+
+<div class="bloque-info">
+
+    <div class="texto">
+        <h3>¿A quién está dirigido?</h3>
+        <ul class="lista">
+            <li>Estudiantes de Básica Superior</li>
+            <li>Docentes</li>
+            <li>Padres de familia</li>
+        </ul>
+    </div>
+
+    <div class="imagen">
+        <div class="img-libre"><img src="Dirigido.png" alt="Imagen informativa" width="500" height="450"></div>
+    </div>
+
+</div>
+
+<div class="invitacion">
+    <h3>Explora el sitio web</h3>
+    <p>
+        Recorre las secciones de normas, riesgos, juegos y videos educativos.
+    </p>
+    <button onclick="mostrar('normas')">Comenzar</button>
+</div>
+
+
+</div>
+
+</div>
+
+
+</section>
+
+ 
+
+<section id="objetivo" class="objetivo">
+
+<div class="contenedor objetivos-avanzado">
+
+
+    <div class="objetivo-info">
+
+        <div class="texto">
+            <h3>¿Por qué es importante este proyecto?</h3>
+            <p>
+                Las redes sociales influyen directamente en la forma en que los estudiantes
+                se comunican, aprenden y se relacionan. Un uso adecuado permite aprovechar
+                sus beneficios educativos y sociales.
+            </p>
+            <p>
+                Sin orientación, los estudiantes pueden enfrentar riesgos como el ciberacoso,
+                la pérdida de privacidad y problemas emocionales que afectan su rendimiento
+                académico y bienestar personal.
+            </p>
+        </div>
+
+     <div>
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/Vn04NEOpExE?si=ww8YErQS--tVDc_m" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+</div>
+
+    </div>
+
+   
+    <h3 class="subtitulo">Objetivos específicos</h3>
+
+    <div class="objetivos-especificos">
+
+        <div class="obj-card">
+            <h4>Concientización</h4>
+            <p>
+                Informar a los estudiantes sobre los riesgos del uso inadecuado de las
+                redes sociales y la importancia de una conducta digital responsable.
+            </p>
+        </div>
+
+        <div class="obj-card">
+            <h4>Prevención</h4>
+            <p>
+                Prevenir situaciones de ciberacoso, violencia digital y uso excesivo
+                de dispositivos tecnológicos.
+            </p>
+        </div>
+
+        <div class="obj-card">
+            <h4>Protección</h4>
+            <p>
+                Enseñar a proteger la información personal, configurar la privacidad
+                y evitar el contacto con desconocidos.
+            </p>
+        </div>
+
+        <div class="obj-card">
+            <h4>Respeto digital</h4>
+            <p>
+                Fomentar la empatía, el respeto y la comunicación positiva dentro
+                de los entornos digitales.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="frase-objetivo">
+        <p>
+            Usar las redes sociales con responsabilidad es una habilidad esencial
+            para la vida digital actual.
+        </p>
+    </div>
+
+</div>
+
+
+    
+
+
+<h3 class="titulo-secundario">Problema actual</h3>
+
+<div class="problemas-grid">
+
+  <div class="problema-card">
+    <img src="ciberacoso.png" >
+    <p>Ciberacoso</p>
+  </div>
+
+  <div class="problema-card">
+    <img src="privacidad.png">
+    <p>Pérdida de privacidad</p>
+  </div>
+
+  <div class="problema-card">
+    <img src="desconocidos.png">
+    <p>Contacto con desconocidos</p>
+  </div>
+
+  <div class="problema-card">
+    <img src="adiccion.png">
+    <p>Uso excesivo del celular</p>
+  </div>
+
+</div>
+
+</div>
+</section>
+
+
+
+<section id="normas">
+<div class="contenedor normas-completa">
+
+    <center><h2 class="titulo-movimiento-suave">Normas de Prevención en el Uso de Redes Sociales</h2></center>
+
+  
+    <p class="texto-central">
+        Las normas de prevención permiten que los estudiantes utilicen las redes sociales
+        de manera segura, responsable y respetuosa, evitando riesgos que puedan afectar
+        su bienestar personal, emocional y académico.
+    </p>
+<div align="center" >
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/XBQIoGOY0kU?si=VgC1YjbFW1UfQoTU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  
+</div>
+ 
+    <div class="bloque-explicativo">
+        <div class="texto">
+            <h3>¿Por qué son necesarias las normas digitales?</h3>
+            <p>
+                En la actualidad, las redes sociales forman parte de la vida diaria de los
+                estudiantes. Sin una orientación adecuada, su uso puede generar problemas
+                como el ciberacoso, la pérdida de privacidad y el uso excesivo de dispositivos.
+            </p>
+            <p>
+                Las normas digitales ayudan a establecer límites claros, promoviendo una
+                convivencia sana y un uso consciente de la tecnología.
+            </p>
+        </div>
+
+        <div class="imagen-lateral">
+            <img src="normas.png" width="400" height="230">
+           
+        </div>
+    </div>
+
+ 
+    <h3 class="subtitulo">Normas básicas que todo estudiante debe cumplir</h3>
+
+    <ul class="lista-simple">
+        <li>Respetar a los demás usuarios en todo momento.</li>
+        <li>No compartir información personal o familiar.</li>
+        <li>Configurar correctamente la privacidad de las cuentas.</li>
+        <li>No aceptar solicitudes de personas desconocidas.</li>
+        <li>Evitar publicar fotos o videos privados.</li>
+        <li>Denunciar contenidos ofensivos o peligrosos.</li>
+    </ul>
+
+    <h3 class="subtitulo">Normas más importantes</h3>
+
+    <div class="cuadros-normas">
+
+        <div class="norma-cuadro">
+            <h4>Respeto digital</h4>
+            <p>
+                Utilizar un lenguaje adecuado y respetuoso en comentarios, mensajes
+                y publicaciones.
+            </p>
+        </div>
+
+        <div class="norma-cuadro">
+            <h4>Protección de datos</h4>
+            <p>
+                Cuidar contraseñas, fotos y datos personales para evitar riesgos.
+            </p>
+        </div>
+
+        <div class="norma-cuadro">
+            <h4>Uso responsable del tiempo</h4>
+            <p>
+                Controlar el tiempo en redes sociales para no afectar el estudio
+                ni la salud.
+            </p>
+        </div>
+
+    </div>
+
+
+    <center><div >
+        <div> <img src="Responsable.png" width="400" height="230">
+       
+        </div>
+        <div class="texto">
+            <h3>Compromiso digital</h3>
+            <p>
+                Cumplir las normas digitales es una responsabilidad compartida entre
+                estudiantes, docentes y familias.
+            </p>
+            <p>
+                Juntos se puede crear un entorno digital seguro, positivo y educativo.
+            </p>
+        </div>
+    </div></center>
+
+
+    <div class="mensaje-final">
+        <p>
+            El respeto, la responsabilidad y la prevención son la base de una
+            buena convivencia digital.
+        </p>
+    </div>
+
+
+</section>
+
+
+<section id="riesgos">
+<center><h2 class="titulo-movimiento-suave">Riesgos del uso inadecuado de las redes sociales</h2></center>
+
+<p class="texto-intro">
+El uso incorrecto de las redes sociales puede generar diversos riesgos que afectan
+la seguridad, la privacidad y el bienestar emocional de los estudiantes.
+Conocer estos riesgos permite prevenirlos y actuar de manera responsable.
+</p>
+
+<div align="center" >
+<iframe width="560" height="315" src="https://www.youtube.com/embed/i4vmy9bgiEM?si=zXUPdD_G1jXx9UkW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+
+<div class="grid-2">
+
+    <div class="card-interactiva" onclick="activar(this)">
+        <h3>Ciberacoso <center><br>Haga Click</center></h3>
+        <p class="oculto">
+        Consiste en insultos, amenazas o burlas realizadas a través de redes sociales,
+        causando daño emocional y afectando la autoestima del estudiante.
+        </p>
+    </div>
+
+    <div class="card-interactiva" onclick="activar(this)">
+        <h3>Exposición a desconocidos <center><br>Haga Click</center></h3>
+        <p class="oculto">
+        Aceptar solicitudes de personas desconocidas puede poner en riesgo la seguridad
+        personal y facilitar situaciones peligrosas.
+        </p>
+    </div>
+
+    <div class="card-interactiva" onclick="activar(this)">
+        <h3>Pérdida de privacidad <center><br>Haga Click</center></h3>
+        <p class="oculto">
+        Compartir datos personales, fotos o ubicación puede provocar el uso indebido
+        de la información.
+        </p>
+    </div>
+
+    <div class="card-interactiva" onclick="activar(this)">
+        <h3>Uso excesivo del celular <center><br>Haga Click</center></h3>
+        <p class="oculto">
+        El uso excesivo de redes sociales puede afectar el rendimiento académico,
+        el descanso y la convivencia familiar.
+        </p>
+    </div>
+
+</div>
+
+
+
+<center><h3 class="titulo-movimiento-suave">Consecuencias de no prevenir estos riesgos</h3>
+
+<ul class="lista">
+    -Problemas emocionales y estrés.<br>
+    -Bajo rendimiento académico.<br>
+    -Conflictos familiares y sociales.<br>
+    -Exposición a contenidos inapropiados.<br>
+</ul>
+
+<p>
+Por ello, es fundamental promover normas de prevención y fomentar un uso consciente
+y equilibrado de las redes sociales.
+</p></center>
+</section>
+
+
+
+
+
+
+<section id="interactivo">
+<div class="contenedor">
+<center><h2>Zona Interactiva</h2></center>
+<center><h3>Aqui encontraras varios juegos interactivos con el tema de Normas de prevención en el uso de<br> redes sociales
+en los estudiantes de Básica Superior</h3></center>
+<div align="center" > <iframe allow="fullscreen; autoplay;" allowfullscreen width="795" height="690" frameborder="0" src="https://es.educaplay.com/juego/27373081-prevencion_en_redes_para_estudiantes.html"></iframe></div>
+<center><h4>Espero que te hayas divertido, seguro que tambien te divertiras con estas adivinanzas</h4></center>
+<div align="center" ><iframe allow="fullscreen; autoplay;" allowfullscreen width="795" height="690" frameborder="0" src="https://es.educaplay.com/juego/27373190-navegando_con_seguridad.html"></iframe></div>
+<center><h5>Si quieres podemos seguir de largo!! <br>Por que los juegos no acaban :))</h5></center>
+<div align="center" ><iframe allow="fullscreen; autoplay;" allowfullscreen width="795" height="690" frameborder="0" src="https://es.educaplay.com/juego/27373246-normas_seguras_en_redes_basico_superior.html"></iframe></div>
+<center><h6>Y por ultimo otro juego. <br>Espero que te hayan gustado</h6></center>
+<div align="center" ><iframe allow="fullscreen; autoplay;" allowfullscreen width="795" height="690" frameborder="0" src="https://es.educaplay.com/juego/27373274-normas_de_uso_seguro_de_redes_basica_superior.html"></iframe></div>
+<button onclick="mensaje()">Consejo</button>
+</div>
+</section>
+
+
+ <footer class="footer-azul"> 
+    <div class="footer-contenido"> 
+        <div class="footer-col"> 
+            <h3>Unidad Educativa Fiscal Dolores Sucre</h3> 
+            <p> Proyecto educativo enfocado en la prevención del uso inadecuado de redes sociales en estudiantes de Básica Superior. </p> 
+        </div> <div class="footer-col"> <h3>Menú</h3> 
+            <ul>
+                 <li><a href="#" onclick="mostrar('inicio')">Inicio</a></li> 
+                 <li><a href="#" onclick="mostrar('objetivo')">Objetivos</a></li> 
+                 <li><a href="#" onclick="mostrar('normas')">Normas</a></li> 
+                 <li><a href="#" onclick="mostrar('riesgos')">Riesgos</a></li>
+                  <li><a href="#" onclick="mostrar('interactivo')">Zona Interactiva</a></li> 
+                </ul> </div> 
+                <div class="footer-col"> <h3>Contacto</h3> 
+                    <p>Guayaquil – Ecuador</p> 
+                    <p>Básica Superior</p> <p>normasdeprevenciondelasredesociales@gmail.com</p> 
+                </div> </div> <div class="footer-franja"> © 2026 – Proyecto de Grado </div> 
+            </footer> 
+
+<script>
+function ingresar(){
+ let nombre=document.getElementById("nombre").value;
+ if(nombre===""){alert("Por favor ingresa tu nombre");return;}
+
+ const pantallaNombre = document.getElementById("pantalla-nombre");
+ const pantallaBienvenida = document.getElementById("pantalla-bienvenida");
+ const contenido = document.getElementById("contenido");
+
+ pantallaNombre.classList.add("fade-out");
+
+ setTimeout(()=>{
+  pantallaNombre.style.display="none";
+
+  pantallaBienvenida.style.display="flex";
+  pantallaBienvenida.classList.add("fade-in");
+
+  document.getElementById("mensajeBienvenida").innerText=
+   "Me alegro que te encuentres aquí, "+nombre;
+
+ },800);
+
+ setTimeout(()=>{
+  pantallaBienvenida.classList.add("fade-out");
+
+  setTimeout(()=>{
+   pantallaBienvenida.style.display="none";
+   contenido.style.display="block";
+   contenido.classList.add("fade-in");
+  },800);
+
+ },4000);
+}
+
+function mostrar(id){
+ document.querySelectorAll("section").forEach(s=>{
+  s.classList.remove("activo");
+ });
+ document.getElementById(id).classList.add("activo");
+}
+
+function mensaje(){
+ alert("Usa las redes sociales con responsabilidad.");
+}
+
+function activar(card){
+ card.classList.toggle("activo");
+}
+</script>
+
+
+</body>
+</html>
